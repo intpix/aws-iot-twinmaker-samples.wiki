@@ -12,14 +12,14 @@ Before you begin, verify that your development environment has the minimum versi
 
 ## Steps
 
-### [Section 1: Establish a project and install its dependencies](#section1)
+**[Section 1: Establish a project and install its dependencies](#section1)**
 
 1. [Create the project directory](#step1)
 1. [Initialize the project package](#step2)
 1. [Install development dependencies](#step3)
 1. [Install runtime dependencies](#step4)
 
-### [Section 2: Create project files and their content](#section2)
+**[Section 2: Create project files and their content](#section2)**
 
 5. [Create a webpack configuration file](#step5)
 1. [Edit the webpack configuration file](#step6)
@@ -30,7 +30,7 @@ Before you begin, verify that your development environment has the minimum versi
 1. [Create the application entry-point file](#step11)
 1. [Edit the application entry-point file](#step12)
 
-### [Section 3: Build and run the application](#section3)
+**[Section 3: Build and run the application](#section3)**
 
 13. [Start the development server](#step13)
 1. [Test the application](#step14)
