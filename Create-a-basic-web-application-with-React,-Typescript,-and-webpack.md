@@ -1,5 +1,3 @@
-# Create a basic React+Typescript+webpack application
-
 This tutorial explains how to create a basic React web application. To provide an enhanced development experience and tooling, the project is configured to use [Typescript](https://www.typescriptlang.org/) for type safety and [webpack](https://webpack.js.org/) for building and bundling the application code.
 
 ## Prerequisites
