@@ -12,7 +12,7 @@ Before you begin, verify that your development environment has the minimum versi
 
 ## Steps
 
-#### [Section 1: Establish a project and install its dependencies](#section1)
+### [Section 1: Establish a project and install its dependencies](#section1)
 
 1. [Create the project directory](#step1)
 1. [Initialize the project package](#step2)
