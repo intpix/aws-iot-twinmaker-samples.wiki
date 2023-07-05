@@ -321,11 +321,11 @@ npm run dev
 
 **14. Test the application**
 
-Navigate to [https://localhost:8080](https://localhost:8080). If you completed the above steps successfully, your browser will display a "Hello world!" message.
+Navigate to [https://localhost:8080](https://localhost:8080). Your browser should display "Hello world!"
 
 ![hello-world-view](https://github.com/intpix/aws-iot-twinmaker-samples/assets/2302741/a83e65ff-7c0c-45ed-9c01-6f6fa52ea44b)
 
-NOTE: The development server creates a self-signed SSL certificate. If your browser warns you of this, accept your browser's "Potential Security Risk Ahead" warning to access the application.
+NOTE: The development server creates a self-signed SSL certificate. If your browser warns you of this, accept thes "Potential Security Risk Ahead" warning to access the application.
 
 ![browser-warning](https://github.com/intpix/aws-iot-twinmaker-samples/assets/2302741/a36f3ef0-c132-4a88-b00c-3c20b3ddd27a)
 
